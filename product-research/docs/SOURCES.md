@@ -1,0 +1,33 @@
+# MaintainX — Harvested Documentation & Knowledge Base Sources
+
+- **Product Slug:** `maintainx`
+- **Total Harvested Documents:** 24 (21 Official Vendor, 3 Third-Party)
+- **Total Extracted Size:** 148.0 KB
+- **Retrieved:** 2026-12-23
+
+| File | Title | Source Type | Size | Original URL | Summary |
+| --- | --- | --- | ---: | --- | --- |
+| `official-assign-a-team-based-on-when-a-work-order-is-created.md` | Assign a Team Based On When a Work Order is Created | Official Vendor | 2.7 KB | https://help.getmaintainx.com/zapier-integration/example-assign-a-team-based-on-when-a-work-order-is-created | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-aveva-connect-integration-architecture.md` | AVEVA CONNECT™ Integration Architecture | Official Vendor | 3.2 KB | https://help.getmaintainx.com/aveva-connect-integration/aveva-connect-architecture-overview | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-complete-a-work-order.md` | Complete a Work Order | Official Vendor | 14.8 KB | https://help.getmaintainx.com/complete-a-work-order | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-configure-ignition-tags-bfe5bf.md` | Configure Ignition Tags | Official Vendor | 6.7 KB | https://help.getmaintainx.com/ignition-integration/configure-ignition-tags | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-configure-ignition-tags.md` | Configure Ignition Tags | Official Vendor | 5.5 KB | https://help.getmaintainx.com/ignition-integration/8.1/configure-ignition-tags | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-connect-maintainx-to-zapier.md` | Connect MaintainX® to Zapier | Official Vendor | 3.7 KB | https://help.getmaintainx.com/zapier-integration/getting-started | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-create-a-work-order-from-an-email.md` | Create a Work Order from an Email | Official Vendor | 2.1 KB | https://help.getmaintainx.com/zapier-integration/example-create-a-work-order-from-an-email | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-ignition-integration-architecture-434a5e.md` | Ignition Integration Architecture | Official Vendor | 7.5 KB | https://help.getmaintainx.com/ignition-integration/ignition-architecture-overview | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-ignition-integration-architecture.md` | Ignition Integration Architecture | Official Vendor | 7.5 KB | https://help.getmaintainx.com/ignition-integration/8.1/ignition-architecture-overview | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-kepware-integration-architecture.md` | Kepware Integration Architecture | Official Vendor | 6.7 KB | https://help.getmaintainx.com/kepware-integration/kepware-architecture-overview | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-maintainx-help-center.md` | MaintainX® Help Center | Official Vendor | 1.5 KB | https://help.getmaintainx.com/ | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-maintainx-training-full-users.md` | MaintainX Training - Full Users | Official Vendor | 2.2 KB | https://www.getmaintainx.com/procedures/d/7WX7MYRFFVI/maintainx-training-full-users | Page image: https://www.getmaintainx.com/procedures/maintainx-global-procedure-library.png... |
+| `official-mqtt-integration-architecture.md` | MQTT Integration Architecture | Official Vendor | 5.7 KB | https://help.getmaintainx.com/mqtt-integration/mqtt-architecture-overview | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-notify-slack-when-an-asset-goes-offline.md` | Notify Slack when an Asset Goes Offline | Official Vendor | 2.6 KB | https://help.getmaintainx.com/zapier-integration/example-notify-slack-when-asset-goes-offline | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-print-or-email-a-work-order.md` | Print or Email a Work Order | Official Vendor | 3.8 KB | https://help.getmaintainx.com/print-or-email-a-work-order | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-set-up-a-trigger-for-a-zap.md` | Set Up a Trigger for a Zap | Official Vendor | 3.1 KB | https://help.getmaintainx.com/zapier-integration/set-up-a-zapier-trigger | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-set-up-an-action-for-a-zap.md` | Set Up an Action for a Zap | Official Vendor | 4.8 KB | https://help.getmaintainx.com/zapier-integration/set-up-a-zapier-action | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-set-up-sso.md` | Set Up SSO | Official Vendor | 4.4 KB | https://help.getmaintainx.com/sso-setup-overview | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-set-up-the-ignition-integration-55c1f4.md` | Set Up the Ignition Integration | Official Vendor | 8.3 KB | https://help.getmaintainx.com/ignition-integration/ignition-setup | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-set-up-the-ignition-integration.md` | Set Up the Ignition Integration | Official Vendor | 8.3 KB | https://help.getmaintainx.com/ignition-integration/8.1/ignition-setup | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `official-work-order-settings.md` | Work Order Settings | Official Vendor | 13.5 KB | https://help.getmaintainx.com/work-order-settings | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
+| `third-party-clyr-for-maintainx-card-spend-and-bills-coded-to-the-work-order.md` | Clyr for MaintainX: card spend and bills coded to the work order | Third-Party (Partner/Community/Technical) | 7.6 KB | https://clyr.io/maintainx-integration | Page image: https://clyr.io/wp-content/uploads/2024/04/profitability-banner.jpg.webp... |
+| `third-party-maintainx-integration-guide.md` | MaintainX Integration Guide | Third-Party (Partner/Community/Technical) | 9.4 KB | https://docs.machinemetrics.com/docs/integrations/maintainx-integration-guide | Page image: https://docs.machinemetrics.com/img/machinemetrics-knowledge-base-social.png... |
+| `third-party-set-up-real-time-monitoring.md` | Set Up Real-Time Monitoring | Third-Party (Partner/Community/Technical) | 12.5 KB | https://help.getmaintainx.com/set-up-real-time-monitoring | Page image: https://help.getmaintainx.com/img/og/og_image_en_01.png... |
