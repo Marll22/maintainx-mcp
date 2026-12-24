@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/maintainx",
+  "description": "Create, update, and track work orders and work requests. Manage assets, locations, and parts; record meter readings; create purchase orders and vendors. Discover organizations, users, teams, categories, and conversations, and send conversation messages.",
+  "categories": ["iot-and-device-control", "task-and-project-management"],
+  "skills": [
+    "manage work orders",
+    "create and list work requests",
+    "track asset maintenance",
+    "monitor parts inventory",
+    "record meter readings",
+    "create purchase orders",
+    "create and list vendors",
+    "discover organizations and conversations",
+    "send conversation messages",
+    "list teams and users"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/maintainx.svg"
+}
